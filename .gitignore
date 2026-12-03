@@ -1,0 +1,40 @@
+# macOS & Editors
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Packet captures (use `git add -f pcaps/<file>` for small representative samples)
+*.pcap
+*.pcapng
+*.cap
+
+# TLS key logs, private keys & secrets
+*keylog*
+sslkeylog*
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+.env
+.env.*
+id_rsa
+id_ed25519
+
+# VPN / real VPS sensitive configs
+*wg*.conf
+*vps*.conf
+
+# Containerlab generated runtime directories & backups
+clab-*/
+*.clab.yml.bak
+
+# Logs & temp files
+*.log
+*.tmp
+tmp/
